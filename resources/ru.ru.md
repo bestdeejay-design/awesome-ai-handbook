@@ -45,6 +45,7 @@
 | **Proglib: Deep Learning** | Подборки и переводы | [proglib.io](https://proglib.io) |
 | **Timeweb Cloud Blog** | Статьи по AI/ML, туториалы | [timeweb.com/ru/blog/](https://timeweb.com/ru/blog/) |
 | **Tproger: AI** | AI-новости, обзоры, переводы | [tproger.ru/tag/ai/](https://tproger.ru/tag/ai/) |
+| **Otdano: Нейросети для работы** | Практическое руководство по ИИ-агентам и рабочим сценариям (таблицы, сверки, ТЗ, автопилоты) | [otdano.ru/blog/neyroseti-dlya-raboty](https://otdano.ru/blog/neyroseti-dlya-raboty) |
 
 ---
 
